@@ -2,7 +2,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "Because I'd hardcoded /Users/me/Downloads/final-final-invoice.pdf, at 2:47 a.m. Priya watched 31 customers 404 — she still keeps my whole laptop.";
+  "\"It works on my machine,\" I told Priya at 2:47 a.m. — 31 customers were 404ing on /Users/me/Downloads/final-final-invoice.pdf, so she still keeps my whole laptop.";
 
 // Gate: one line, 1-200 characters, not only whitespace.
 if (line.trim().length === 0 || [...line].length > 200 || /[\r\n]/.test(line)) {
