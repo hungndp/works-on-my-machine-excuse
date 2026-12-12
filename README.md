@@ -8,7 +8,7 @@ Entry for the make.fun bounty [It Works on My Machine: One Line Excuse](https://
 
 ## The line
 
-> "It works on my machine," I told Priya at 2:47 a.m. — 31 customers were 404ing on /Users/me/Downloads/final-final-invoice.pdf, so she still keeps my whole laptop.
+> "It works on my machine," I told Rosa at 1:36 a.m. — every receipt printed to the printer under my desk, so 214 customers waited while she still unjams it by hand.
 
 ## How it runs
 
